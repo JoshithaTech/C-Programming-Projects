@@ -27,7 +27,7 @@ printf("Result = %.2f", num1 / num2);
 }
 else 
 {
-printf("Error!\Division by zero is not allowed.");
+printf("Error!Division by zero is not allowed.");
 }
 break;
 default:
